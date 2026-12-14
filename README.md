@@ -1,0 +1,38 @@
+# Word Blast Scramble: word rarity tiers
+
+The list of words the game Word Blast Scramble accepts, each with the rarity tier
+that sets its score multiplier. Dictionary version `2026.11-proto1`,
+168,351 words.
+
+## Files
+
+- `rarity-tiers.tsv`: one word per line, `word<TAB>tier`, lowercase, sorted.
+- `LICENSE.md`: the licence (CC BY-SA 4.0).
+
+## How it was made
+
+1. Words come from ENABLE (public domain), 2 to 15 letters, with offensive words
+   removed using the List of Dirty, Naughty, Obscene, and Otherwise Bad Words
+   (CC BY 4.0) and the game's own extra block and allow lists.
+2. Each word's English frequency was looked up in wordfreq 3.1.1
+   as a Zipf value (`zipf_frequency(word, "en")`; 0 when wordfreq does not know it).
+3. The Zipf value was bucketed into a tier:
+
+| Tier | Zipf at least | Words |
+|---|---|---|
+| `common` | 4.0 | 6,417 |
+| `uncommon` | 3.0 | 16,210 |
+| `rare` | 2.0 | 29,691 |
+| `legendary` | 0.0 | 116,033 |
+
+## Attribution
+
+Word frequencies from wordfreq by Robyn Speer, CC BY-SA 4.0
+(https://github.com/rspeer/wordfreq). Offensive-word filter based on the List of
+Dirty, Naughty, Obscene, and Otherwise Bad Words, CC BY 4.0. Word list based on
+ENABLE (public domain).
+
+## Licence
+
+CC BY-SA 4.0. See `LICENSE.md`. You may share and adapt this list, including
+commercially, if you give credit and share your adaptations under the same licence.
