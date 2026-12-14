@@ -16,14 +16,18 @@ that sets its score multiplier. Dictionary version `2026.11-proto1`,
    (CC BY 4.0) and the game's own extra block and allow lists.
 2. Each word's English frequency was looked up in wordfreq 3.1.1
    as a Zipf value (`zipf_frequency(word, "en")`; 0 when wordfreq does not know it).
-3. The Zipf value was bucketed into a tier:
+3. A plural or other simple inflection (-s, -es, -ies, -ed, -er, -est, -ing, -ly)
+   of a better-known word in the list uses that word's Zipf value minus
+   0.5 instead, if that is higher, but reaches no tier above
+   `uncommon` that way. So `revenging` follows `revenge`.
+4. The Zipf value was bucketed into a tier:
 
 | Tier | Zipf at least | Words |
 |---|---|---|
-| `common` | 4.0 | 6,417 |
-| `uncommon` | 3.0 | 16,210 |
-| `rare` | 2.0 | 29,691 |
-| `legendary` | 0.0 | 116,033 |
+| `common` | 3.5 | 12,741 |
+| `uncommon` | 2.5 | 36,629 |
+| `rare` | 1.5 | 38,927 |
+| `legendary` | 0.0 | 80,054 |
 
 ## Attribution
 
