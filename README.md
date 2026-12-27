@@ -1,8 +1,8 @@
 # Word Blast Scramble: word rarity tiers
 
 The list of words the game Word Blast Scramble accepts, each with the rarity tier
-that sets its score multiplier. Dictionary version `2026.11-proto1`,
-168,351 words.
+that sets its score multiplier. Dictionary version `2026.12-1`,
+168,314 words.
 
 ## Files
 
@@ -24,10 +24,10 @@ that sets its score multiplier. Dictionary version `2026.11-proto1`,
 
 | Tier | Zipf at least | Words |
 |---|---|---|
-| `common` | 3.5 | 12,741 |
-| `uncommon` | 2.5 | 36,629 |
-| `rare` | 1.5 | 38,927 |
-| `legendary` | 0.0 | 80,054 |
+| `common` | 3.5 | 12,731 |
+| `uncommon` | 2.5 | 36,593 |
+| `rare` | 1.5 | 38,925 |
+| `legendary` | 0.0 | 80,065 |
 
 ## Attribution
 
